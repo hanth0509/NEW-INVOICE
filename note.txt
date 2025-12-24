@@ -1,0 +1,5 @@
+# tạo virtualenv
+python -m venv venv
+
+# kích hoạt:
+venv\Scripts\activate
